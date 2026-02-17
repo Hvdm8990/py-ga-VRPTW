@@ -100,6 +100,9 @@ ENV/
 # mypy
 .mypy_cache/
 
+# Streamlit secrets
+**/secrets.toml
+
 # macOS
 .DS_Store
 
